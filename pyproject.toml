@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orpheus_orchestration"
+version = "0.1.0"
+description = "A local queue for background workers that yield to your projects."
+requires-python = ">=3.11"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{name = "Dan Johnson"}]
+
+[project.urls]
+Source = "https://github.com/kamtS/orpheus_orchestration"
+Homepage = "https://danjohnson.au/tools/orpheus-orchestration/"
+
+[project.scripts]
+orpheus = "orpheus_orchestration.cli:main"
+
+[tool.setuptools]
+packages = ["orpheus_orchestration"]
